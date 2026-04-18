@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
         "WhatsApp Image 2026-04-17 at 14.55.43 (1).jpeg",
         "WhatsApp Image 2026-04-17 at 14.55.43.jpeg",
         "WhatsApp Image 2026-04-17 at 15.18.26.jpeg",
-        "forage.jpg"
+        "forage.jpeg"
     ];
 
     const galleryGrid = document.getElementById('gallery-grid');
