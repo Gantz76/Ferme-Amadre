@@ -33,13 +33,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. Inject Images into Gallery & set Hero background
     const imagesList = [
-        "WhatsApp Image 2026-04-17 at 14.43.42 (1).jpeg",
         "WhatsApp Image 2026-04-17 at 14.43.42.jpeg",
         "WhatsApp Image 2026-04-17 at 14.44.39.jpeg",
         "WhatsApp Image 2026-04-17 at 14.44.42.jpeg",
         "WhatsApp Image 2026-04-17 at 14.44.43.jpeg",
         "WhatsApp Image 2026-04-17 at 14.55.42.jpeg",
-        "WhatsApp Image 2026-04-17 at 14.55.43 (1).jpeg",
         "WhatsApp Image 2026-04-17 at 14.55.43.jpeg",
         "WhatsApp Image 2026-04-17 at 15.18.26.jpeg",
         "forage.jpeg"
